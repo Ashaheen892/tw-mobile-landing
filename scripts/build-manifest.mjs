@@ -288,7 +288,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-mobile-landing",
-  name: { ar: "مجموعة إكسسوارات الجوال", en: "Mobile accessories" },
+  name: { ar: "مجموعة إكسسوارات الجوال", en: "Saji Mobile accessories" },
   description: {
     ar: "صفحتا هبوط لمتاجر إكسسوارات الجوال. شحنة تعرض المنتجات حسب المنفذ وحاسبة وقت الشحن وألوان الكفرات وطقم بخصم متدرّج ومقارنة منتجين، وبرق تختصر الطريق إلى الكفرات والطقم والآراء.",
     en: "Two landing pages for phone accessory stores. Shahna filters by port, estimates charge time, shows case colours, a tiered kit discount and a two-product comparison. Barq goes straight to cases, the kit and reviews.",
