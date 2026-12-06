@@ -173,6 +173,19 @@ const components = [
     ],
   },
   {
+    title: "شريط الفيديو (ريلز)",
+    icon: "sicon-image",
+    name: "mobile-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["بالفيديو", "On video"], title: ["جرّبها قبل أن تطلب", "Try it before you order"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/4631131/4631131-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/4631131/pexels-photo-4631131.jpeg?auto=compress&cs=tinysrgb&w=600", ["الشحن", "Charging"], ["من ٠ إلى ٨٠", "0 to 80"], ["حاسبة الشحن", "Charge calculator"], "#charge"],
+        ["https://videos.pexels.com/video-files/6278834/6278834-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/6278834/pexels-photo-6278834.jpeg?auto=compress&cs=tinysrgb&w=600", ["الكفر", "The case"], ["تركيب في ثانية", "Snaps on in a second"], ["الألوان", "Colours"], "#cases"],
+        ["https://videos.pexels.com/video-files/6324863/6324863-sd_540_960_24fps.mp4", "https://images.pexels.com/videos/6324863/pexels-photo-6324863.jpeg?auto=compress&cs=tinysrgb&w=600", ["السماعات", "Earbuds"], ["أول تشغيل", "First pairing"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/6374207/6374207-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/6374207/pexels-photo-6374207.jpeg?auto=compress&cs=tinysrgb&w=600", ["الطقم", "The kit"], ["فتح العلبة", "Unboxing"], ["ركّب طقمك", "Build a kit"], "#kit"],
+      ] }),
+  },
+  {
     title: "أسئلة الإكسسوارات",
     icon: "sicon-help",
     name: "mobile-faq",
@@ -241,6 +254,13 @@ const components = [
     }),
   },
   {
+    title: "إشعار الخصم (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "mobile-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["إشعار جديد · الآن", "New notification · now"], title: ["خصم على أول طلب", "Off your first order"], text: ["استخدم الكود عند الدفع، يعمل على كل الإكسسوارات.", "Use the code at checkout on any accessory."], percent: ["١٥٪", "15%"], code: "SHAHNA15", note: ["على الطلبات فوق ١٠٠ ر.س.", "On orders over SAR 100."], button: ["تسوّق الآن", "Shop now"], image: IMG.l }),
+  },
+  {
     title: "فوتر الودجات",
     icon: "sicon-store",
     name: "widget-footer",
@@ -257,26 +277,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن منتج", "Hello, I have a question about a product"],
       waBg: "#00c2a8", waInk: "#08121a", topBg: "#3d5afe", topInk: "#ffffff",
     }),
-  },
-  {
-    title: "شريط الفيديو (ريلز)",
-    icon: "sicon-image",
-    name: "mobile-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["بالفيديو", "On video"], title: ["جرّبها قبل أن تطلب", "Try it before you order"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/4631131/4631131-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/4631131/pexels-photo-4631131.jpeg?auto=compress&cs=tinysrgb&w=600", ["الشحن", "Charging"], ["من ٠ إلى ٨٠", "0 to 80"], ["حاسبة الشحن", "Charge calculator"], "#charge"],
-        ["https://videos.pexels.com/video-files/6278834/6278834-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/6278834/pexels-photo-6278834.jpeg?auto=compress&cs=tinysrgb&w=600", ["الكفر", "The case"], ["تركيب في ثانية", "Snaps on in a second"], ["الألوان", "Colours"], "#cases"],
-        ["https://videos.pexels.com/video-files/6324863/6324863-sd_540_960_24fps.mp4", "https://images.pexels.com/videos/6324863/pexels-photo-6324863.jpeg?auto=compress&cs=tinysrgb&w=600", ["السماعات", "Earbuds"], ["أول تشغيل", "First pairing"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/6374207/6374207-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/6374207/pexels-photo-6374207.jpeg?auto=compress&cs=tinysrgb&w=600", ["الطقم", "The kit"], ["فتح العلبة", "Unboxing"], ["ركّب طقمك", "Build a kit"], "#kit"],
-      ] }),
-  },
-  {
-    title: "إشعار الخصم (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "mobile-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["إشعار جديد · الآن", "New notification · now"], title: ["خصم على أول طلب", "Off your first order"], text: ["استخدم الكود عند الدفع، يعمل على كل الإكسسوارات.", "Use the code at checkout on any accessory."], percent: ["١٥٪", "15%"], code: "SHAHNA15", note: ["على الطلبات فوق ١٠٠ ر.س.", "On orders over SAR 100."], button: ["تسوّق الآن", "Shop now"], image: IMG.l }),
   },
 ];
 

@@ -2546,6 +2546,283 @@
             "image": ""
         },
         {
+            "title": "شريط الفيديو (ريلز)",
+            "icon": "sicon-image",
+            "name": "mobile-reels",
+            "props": {
+                "min-height": "560px"
+            },
+            "fields": [
+                {
+                    "id": "kicker",
+                    "type": "string",
+                    "format": "text",
+                    "label": "السطر العلوي",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": {
+                        "ar": "بالفيديو",
+                        "en": "On video"
+                    }
+                },
+                {
+                    "id": "title",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": {
+                        "ar": "جرّبها قبل أن تطلب",
+                        "en": "Try it before you order"
+                    }
+                },
+                {
+                    "id": "text",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "النص",
+                    "icon": "sicon-paragraph",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 800,
+                    "value": {
+                        "ar": "",
+                        "en": ""
+                    }
+                },
+                {
+                    "id": "items",
+                    "type": "collection",
+                    "format": "collection",
+                    "required": true,
+                    "minLength": 1,
+                    "maxLength": 12,
+                    "item_label": "مقطع",
+                    "fields": [
+                        {
+                            "id": "items.video",
+                            "type": "string",
+                            "format": "text",
+                            "label": "رابط الفيديو",
+                            "icon": "sicon-link",
+                            "multilanguage": false,
+                            "required": false,
+                            "description": "رابط ملف MP4 أو يوتيوب أو فيميو. يعمل بلا صوت، والصورة تظهر قبل تحميله. الأفضل مقطع طولي ٩:١٦.",
+                            "minLength": 0,
+                            "maxLength": 500,
+                            "value": ""
+                        },
+                        {
+                            "id": "items.poster",
+                            "type": "string",
+                            "format": "image",
+                            "label": "صورة الغلاف",
+                            "icon": "sicon-image",
+                            "required": false,
+                            "description": "المقاس المقترح 720×1280 بكسل (طولية).",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.name",
+                            "type": "string",
+                            "format": "text",
+                            "label": "العنوان",
+                            "icon": "sicon-format-text-alt",
+                            "multilanguage": true,
+                            "required": false,
+                            "description": null,
+                            "minLength": 0,
+                            "maxLength": 50,
+                            "value": {
+                                "ar": "",
+                                "en": ""
+                            }
+                        },
+                        {
+                            "id": "items.detail",
+                            "type": "string",
+                            "format": "text",
+                            "label": "سطر صغير",
+                            "icon": "sicon-format-text-alt",
+                            "multilanguage": true,
+                            "required": false,
+                            "description": null,
+                            "minLength": 0,
+                            "maxLength": 70,
+                            "value": {
+                                "ar": "",
+                                "en": ""
+                            }
+                        },
+                        {
+                            "id": "items.button",
+                            "type": "string",
+                            "format": "text",
+                            "label": "نص الزر",
+                            "icon": "sicon-format-text-alt",
+                            "multilanguage": true,
+                            "required": false,
+                            "description": null,
+                            "minLength": 0,
+                            "maxLength": 30,
+                            "value": {
+                                "ar": "",
+                                "en": ""
+                            }
+                        },
+                        {
+                            "id": "items.url",
+                            "type": "string",
+                            "format": "text",
+                            "label": "رابط الزر",
+                            "icon": "sicon-link",
+                            "multilanguage": false,
+                            "required": false,
+                            "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+                            "minLength": 0,
+                            "maxLength": 500,
+                            "value": ""
+                        }
+                    ],
+                    "value": [
+                        {
+                            "items.video": "https://videos.pexels.com/video-files/4631131/4631131-sd_506_960_25fps.mp4",
+                            "items.poster": "https://images.pexels.com/videos/4631131/pexels-photo-4631131.jpeg?auto=compress&cs=tinysrgb&w=600",
+                            "items.name": {
+                                "ar": "الشحن",
+                                "en": "Charging"
+                            },
+                            "items.detail": {
+                                "ar": "من ٠ إلى ٨٠",
+                                "en": "0 to 80"
+                            },
+                            "items.button": {
+                                "ar": "حاسبة الشحن",
+                                "en": "Charge calculator"
+                            },
+                            "items.url": "#charge"
+                        },
+                        {
+                            "items.video": "https://videos.pexels.com/video-files/6278834/6278834-sd_540_960_30fps.mp4",
+                            "items.poster": "https://images.pexels.com/videos/6278834/pexels-photo-6278834.jpeg?auto=compress&cs=tinysrgb&w=600",
+                            "items.name": {
+                                "ar": "الكفر",
+                                "en": "The case"
+                            },
+                            "items.detail": {
+                                "ar": "تركيب في ثانية",
+                                "en": "Snaps on in a second"
+                            },
+                            "items.button": {
+                                "ar": "الألوان",
+                                "en": "Colours"
+                            },
+                            "items.url": "#cases"
+                        },
+                        {
+                            "items.video": "https://videos.pexels.com/video-files/6324863/6324863-sd_540_960_24fps.mp4",
+                            "items.poster": "https://images.pexels.com/videos/6324863/pexels-photo-6324863.jpeg?auto=compress&cs=tinysrgb&w=600",
+                            "items.name": {
+                                "ar": "السماعات",
+                                "en": "Earbuds"
+                            },
+                            "items.detail": {
+                                "ar": "أول تشغيل",
+                                "en": "First pairing"
+                            },
+                            "items.button": {
+                                "ar": "",
+                                "en": ""
+                            },
+                            "items.url": ""
+                        },
+                        {
+                            "items.video": "https://videos.pexels.com/video-files/6374207/6374207-sd_506_960_30fps.mp4",
+                            "items.poster": "https://images.pexels.com/videos/6374207/pexels-photo-6374207.jpeg?auto=compress&cs=tinysrgb&w=600",
+                            "items.name": {
+                                "ar": "الطقم",
+                                "en": "The kit"
+                            },
+                            "items.detail": {
+                                "ar": "فتح العلبة",
+                                "en": "Unboxing"
+                            },
+                            "items.button": {
+                                "ar": "ركّب طقمك",
+                                "en": "Build a kit"
+                            },
+                            "items.url": "#kit"
+                        }
+                    ]
+                },
+                {
+                    "id": "bg_color",
+                    "type": "string",
+                    "format": "color",
+                    "inputType": "color",
+                    "label": "لون الخلفية",
+                    "icon": "sicon-format-fill",
+                    "required": false,
+                    "description": null,
+                    "value": ""
+                },
+                {
+                    "id": "color_scheme",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "source": "Manual",
+                    "label": "وضع الألوان",
+                    "icon": "sicon-list",
+                    "required": false,
+                    "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+                    "options": [
+                        {
+                            "label": "حسب رأس الصفحة",
+                            "value": "auto",
+                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+                        },
+                        {
+                            "label": "فاتح دائماً",
+                            "value": "light",
+                            "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+                        },
+                        {
+                            "label": "داكن دائماً",
+                            "value": "dark",
+                            "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "حسب رأس الصفحة",
+                            "value": "auto",
+                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+                        }
+                    ],
+                    "value": [
+                        {
+                            "label": "حسب رأس الصفحة",
+                            "value": "auto",
+                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+                        }
+                    ]
+                }
+            ],
+            "key": "f78af441-eab4-40e9-9f54-81ee39ade839",
+            "image": ""
+        },
+        {
             "title": "أسئلة الإكسسوارات",
             "icon": "sicon-help",
             "name": "mobile-faq",
@@ -3652,6 +3929,244 @@
             "image": ""
         },
         {
+            "title": "إشعار الخصم (نافذة الخصم)",
+            "icon": "sicon-star",
+            "name": "mobile-offer",
+            "props": {
+                "min-height": "320px"
+            },
+            "fields": [
+                {
+                    "id": "kicker",
+                    "type": "string",
+                    "format": "text",
+                    "label": "السطر العلوي",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": {
+                        "ar": "إشعار جديد · الآن",
+                        "en": "New notification · now"
+                    }
+                },
+                {
+                    "id": "title",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": {
+                        "ar": "خصم على أول طلب",
+                        "en": "Off your first order"
+                    }
+                },
+                {
+                    "id": "text",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "النص",
+                    "icon": "sicon-paragraph",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 800,
+                    "value": {
+                        "ar": "استخدم الكود عند الدفع، يعمل على كل الإكسسوارات.",
+                        "en": "Use the code at checkout on any accessory."
+                    }
+                },
+                {
+                    "id": "percent",
+                    "type": "string",
+                    "format": "text",
+                    "label": "الخصم بخط كبير",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 12,
+                    "value": {
+                        "ar": "١٥٪",
+                        "en": "15%"
+                    }
+                },
+                {
+                    "id": "code",
+                    "type": "string",
+                    "format": "text",
+                    "label": "كود الخصم",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": false,
+                    "required": false,
+                    "description": "يظهر مع زر نسخ. اتركه فارغاً لإخفائه.",
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": "SHAHNA15"
+                },
+                {
+                    "id": "ends",
+                    "type": "string",
+                    "format": "text",
+                    "label": "ينتهي في (اختياري)",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": false,
+                    "required": false,
+                    "description": "بالصيغة 2026-12-31 23:59 . اتركه فارغاً لإخفاء العداد.",
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": ""
+                },
+                {
+                    "id": "note",
+                    "type": "string",
+                    "format": "text",
+                    "label": "سطر الشروط",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 120,
+                    "value": {
+                        "ar": "على الطلبات فوق ١٠٠ ر.س.",
+                        "en": "On orders over SAR 100."
+                    }
+                },
+                {
+                    "id": "image",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة (اختيارية)",
+                    "icon": "sicon-image",
+                    "required": false,
+                    "description": "المقاس المقترح 800×800 بكسل.",
+                    "value": "https://images.pexels.com/photos/14706040/pexels-photo-14706040.jpeg?auto=compress&cs=tinysrgb&w=600"
+                },
+                {
+                    "id": "button",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص الزر",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": true,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": {
+                        "ar": "تسوّق الآن",
+                        "en": "Shop now"
+                    }
+                },
+                {
+                    "id": "url",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رابط الزر",
+                    "icon": "sicon-link",
+                    "multilanguage": false,
+                    "required": false,
+                    "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+                    "minLength": 0,
+                    "maxLength": 500,
+                    "value": ""
+                },
+                {
+                    "id": "of-popup",
+                    "type": "static",
+                    "format": "line"
+                },
+                {
+                    "id": "popup",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهارها كنافذة منبثقة أيضاً",
+                    "icon": "sicon-toggle-off",
+                    "required": false,
+                    "description": "تظهر مرة واحدة لكل زيارة بعد عدد الثواني أدناه، ويستطيع الزائر إغلاقها. لا تظهر داخل محرر سلة.",
+                    "value": true,
+                    "selected": true
+                },
+                {
+                    "id": "delay",
+                    "type": "string",
+                    "format": "text",
+                    "label": "بعد كم ثانية تظهر النافذة",
+                    "icon": "sicon-format-text-alt",
+                    "multilanguage": false,
+                    "required": false,
+                    "description": null,
+                    "minLength": 0,
+                    "maxLength": 180,
+                    "value": "8"
+                },
+                {
+                    "id": "bg_color",
+                    "type": "string",
+                    "format": "color",
+                    "inputType": "color",
+                    "label": "لون الخلفية",
+                    "icon": "sicon-format-fill",
+                    "required": false,
+                    "description": null,
+                    "value": ""
+                },
+                {
+                    "id": "color_scheme",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "source": "Manual",
+                    "label": "وضع الألوان",
+                    "icon": "sicon-list",
+                    "required": false,
+                    "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+                    "options": [
+                        {
+                            "label": "حسب رأس الصفحة",
+                            "value": "auto",
+                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+                        },
+                        {
+                            "label": "فاتح دائماً",
+                            "value": "light",
+                            "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+                        },
+                        {
+                            "label": "داكن دائماً",
+                            "value": "dark",
+                            "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "حسب رأس الصفحة",
+                            "value": "auto",
+                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+                        }
+                    ],
+                    "value": [
+                        {
+                            "label": "حسب رأس الصفحة",
+                            "value": "auto",
+                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+                        }
+                    ]
+                }
+            ],
+            "key": "c179e4f5-3d4d-4f28-b35a-69fff429b873",
+            "image": ""
+        },
+        {
             "title": "فوتر الودجات",
             "icon": "sicon-footer",
             "name": "widget-footer",
@@ -4470,521 +4985,6 @@
                 }
             ],
             "key": "28720af2-c01f-435e-a1e1-6d49a4344665",
-            "image": ""
-        },
-        {
-            "title": "شريط الفيديو (ريلز)",
-            "icon": "sicon-image",
-            "name": "mobile-reels",
-            "props": {
-                "min-height": "560px"
-            },
-            "fields": [
-                {
-                    "id": "kicker",
-                    "type": "string",
-                    "format": "text",
-                    "label": "السطر العلوي",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": {
-                        "ar": "بالفيديو",
-                        "en": "On video"
-                    }
-                },
-                {
-                    "id": "title",
-                    "type": "string",
-                    "format": "text",
-                    "label": "العنوان",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": {
-                        "ar": "جرّبها قبل أن تطلب",
-                        "en": "Try it before you order"
-                    }
-                },
-                {
-                    "id": "text",
-                    "type": "string",
-                    "format": "textarea",
-                    "label": "النص",
-                    "icon": "sicon-paragraph",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 800,
-                    "value": {
-                        "ar": "",
-                        "en": ""
-                    }
-                },
-                {
-                    "id": "items",
-                    "type": "collection",
-                    "format": "collection",
-                    "required": true,
-                    "minLength": 1,
-                    "maxLength": 12,
-                    "item_label": "مقطع",
-                    "fields": [
-                        {
-                            "id": "items.video",
-                            "type": "string",
-                            "format": "text",
-                            "label": "رابط الفيديو",
-                            "icon": "sicon-link",
-                            "multilanguage": false,
-                            "required": false,
-                            "description": "رابط ملف MP4 أو يوتيوب أو فيميو. يعمل بلا صوت، والصورة تظهر قبل تحميله. الأفضل مقطع طولي ٩:١٦.",
-                            "minLength": 0,
-                            "maxLength": 500,
-                            "value": ""
-                        },
-                        {
-                            "id": "items.poster",
-                            "type": "string",
-                            "format": "image",
-                            "label": "صورة الغلاف",
-                            "icon": "sicon-image",
-                            "required": false,
-                            "description": "المقاس المقترح 720×1280 بكسل (طولية).",
-                            "value": ""
-                        },
-                        {
-                            "id": "items.name",
-                            "type": "string",
-                            "format": "text",
-                            "label": "العنوان",
-                            "icon": "sicon-format-text-alt",
-                            "multilanguage": true,
-                            "required": false,
-                            "description": null,
-                            "minLength": 0,
-                            "maxLength": 50,
-                            "value": {
-                                "ar": "",
-                                "en": ""
-                            }
-                        },
-                        {
-                            "id": "items.detail",
-                            "type": "string",
-                            "format": "text",
-                            "label": "سطر صغير",
-                            "icon": "sicon-format-text-alt",
-                            "multilanguage": true,
-                            "required": false,
-                            "description": null,
-                            "minLength": 0,
-                            "maxLength": 70,
-                            "value": {
-                                "ar": "",
-                                "en": ""
-                            }
-                        },
-                        {
-                            "id": "items.button",
-                            "type": "string",
-                            "format": "text",
-                            "label": "نص الزر",
-                            "icon": "sicon-format-text-alt",
-                            "multilanguage": true,
-                            "required": false,
-                            "description": null,
-                            "minLength": 0,
-                            "maxLength": 30,
-                            "value": {
-                                "ar": "",
-                                "en": ""
-                            }
-                        },
-                        {
-                            "id": "items.url",
-                            "type": "string",
-                            "format": "text",
-                            "label": "رابط الزر",
-                            "icon": "sicon-link",
-                            "multilanguage": false,
-                            "required": false,
-                            "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
-                            "minLength": 0,
-                            "maxLength": 500,
-                            "value": ""
-                        }
-                    ],
-                    "value": [
-                        {
-                            "items.video": "https://videos.pexels.com/video-files/4631131/4631131-sd_506_960_25fps.mp4",
-                            "items.poster": "https://images.pexels.com/videos/4631131/pexels-photo-4631131.jpeg?auto=compress&cs=tinysrgb&w=600",
-                            "items.name": {
-                                "ar": "الشحن",
-                                "en": "Charging"
-                            },
-                            "items.detail": {
-                                "ar": "من ٠ إلى ٨٠",
-                                "en": "0 to 80"
-                            },
-                            "items.button": {
-                                "ar": "حاسبة الشحن",
-                                "en": "Charge calculator"
-                            },
-                            "items.url": "#charge"
-                        },
-                        {
-                            "items.video": "https://videos.pexels.com/video-files/6278834/6278834-sd_540_960_30fps.mp4",
-                            "items.poster": "https://images.pexels.com/videos/6278834/pexels-photo-6278834.jpeg?auto=compress&cs=tinysrgb&w=600",
-                            "items.name": {
-                                "ar": "الكفر",
-                                "en": "The case"
-                            },
-                            "items.detail": {
-                                "ar": "تركيب في ثانية",
-                                "en": "Snaps on in a second"
-                            },
-                            "items.button": {
-                                "ar": "الألوان",
-                                "en": "Colours"
-                            },
-                            "items.url": "#cases"
-                        },
-                        {
-                            "items.video": "https://videos.pexels.com/video-files/6324863/6324863-sd_540_960_24fps.mp4",
-                            "items.poster": "https://images.pexels.com/videos/6324863/pexels-photo-6324863.jpeg?auto=compress&cs=tinysrgb&w=600",
-                            "items.name": {
-                                "ar": "السماعات",
-                                "en": "Earbuds"
-                            },
-                            "items.detail": {
-                                "ar": "أول تشغيل",
-                                "en": "First pairing"
-                            },
-                            "items.button": {
-                                "ar": "",
-                                "en": ""
-                            },
-                            "items.url": ""
-                        },
-                        {
-                            "items.video": "https://videos.pexels.com/video-files/6374207/6374207-sd_506_960_30fps.mp4",
-                            "items.poster": "https://images.pexels.com/videos/6374207/pexels-photo-6374207.jpeg?auto=compress&cs=tinysrgb&w=600",
-                            "items.name": {
-                                "ar": "الطقم",
-                                "en": "The kit"
-                            },
-                            "items.detail": {
-                                "ar": "فتح العلبة",
-                                "en": "Unboxing"
-                            },
-                            "items.button": {
-                                "ar": "ركّب طقمك",
-                                "en": "Build a kit"
-                            },
-                            "items.url": "#kit"
-                        }
-                    ]
-                },
-                {
-                    "id": "bg_color",
-                    "type": "string",
-                    "format": "color",
-                    "inputType": "color",
-                    "label": "لون الخلفية",
-                    "icon": "sicon-format-fill",
-                    "required": false,
-                    "description": null,
-                    "value": ""
-                },
-                {
-                    "id": "color_scheme",
-                    "type": "items",
-                    "format": "dropdown-list",
-                    "source": "Manual",
-                    "label": "وضع الألوان",
-                    "icon": "sicon-list",
-                    "required": false,
-                    "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
-                    "options": [
-                        {
-                            "label": "حسب رأس الصفحة",
-                            "value": "auto",
-                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
-                        },
-                        {
-                            "label": "فاتح دائماً",
-                            "value": "light",
-                            "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
-                        },
-                        {
-                            "label": "داكن دائماً",
-                            "value": "dark",
-                            "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
-                        }
-                    ],
-                    "selected": [
-                        {
-                            "label": "حسب رأس الصفحة",
-                            "value": "auto",
-                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
-                        }
-                    ],
-                    "value": [
-                        {
-                            "label": "حسب رأس الصفحة",
-                            "value": "auto",
-                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
-                        }
-                    ]
-                }
-            ],
-            "key": "f78af441-eab4-40e9-9f54-81ee39ade839",
-            "image": ""
-        },
-        {
-            "title": "إشعار الخصم (نافذة الخصم)",
-            "icon": "sicon-star",
-            "name": "mobile-offer",
-            "props": {
-                "min-height": "320px"
-            },
-            "fields": [
-                {
-                    "id": "kicker",
-                    "type": "string",
-                    "format": "text",
-                    "label": "السطر العلوي",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": {
-                        "ar": "إشعار جديد · الآن",
-                        "en": "New notification · now"
-                    }
-                },
-                {
-                    "id": "title",
-                    "type": "string",
-                    "format": "text",
-                    "label": "العنوان",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": {
-                        "ar": "خصم على أول طلب",
-                        "en": "Off your first order"
-                    }
-                },
-                {
-                    "id": "text",
-                    "type": "string",
-                    "format": "textarea",
-                    "label": "النص",
-                    "icon": "sicon-paragraph",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 800,
-                    "value": {
-                        "ar": "استخدم الكود عند الدفع، يعمل على كل الإكسسوارات.",
-                        "en": "Use the code at checkout on any accessory."
-                    }
-                },
-                {
-                    "id": "percent",
-                    "type": "string",
-                    "format": "text",
-                    "label": "الخصم بخط كبير",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 12,
-                    "value": {
-                        "ar": "١٥٪",
-                        "en": "15%"
-                    }
-                },
-                {
-                    "id": "code",
-                    "type": "string",
-                    "format": "text",
-                    "label": "كود الخصم",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": false,
-                    "required": false,
-                    "description": "يظهر مع زر نسخ. اتركه فارغاً لإخفائه.",
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": "SHAHNA15"
-                },
-                {
-                    "id": "ends",
-                    "type": "string",
-                    "format": "text",
-                    "label": "ينتهي في (اختياري)",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": false,
-                    "required": false,
-                    "description": "بالصيغة 2026-12-31 23:59 . اتركه فارغاً لإخفاء العداد.",
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": ""
-                },
-                {
-                    "id": "note",
-                    "type": "string",
-                    "format": "text",
-                    "label": "سطر الشروط",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 120,
-                    "value": {
-                        "ar": "على الطلبات فوق ١٠٠ ر.س.",
-                        "en": "On orders over SAR 100."
-                    }
-                },
-                {
-                    "id": "image",
-                    "type": "string",
-                    "format": "image",
-                    "label": "صورة (اختيارية)",
-                    "icon": "sicon-image",
-                    "required": false,
-                    "description": "المقاس المقترح 800×800 بكسل.",
-                    "value": "https://images.pexels.com/photos/14706040/pexels-photo-14706040.jpeg?auto=compress&cs=tinysrgb&w=600"
-                },
-                {
-                    "id": "button",
-                    "type": "string",
-                    "format": "text",
-                    "label": "نص الزر",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": {
-                        "ar": "تسوّق الآن",
-                        "en": "Shop now"
-                    }
-                },
-                {
-                    "id": "url",
-                    "type": "string",
-                    "format": "text",
-                    "label": "رابط الزر",
-                    "icon": "sicon-link",
-                    "multilanguage": false,
-                    "required": false,
-                    "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
-                    "minLength": 0,
-                    "maxLength": 500,
-                    "value": ""
-                },
-                {
-                    "id": "of-popup",
-                    "type": "static",
-                    "format": "line"
-                },
-                {
-                    "id": "popup",
-                    "type": "boolean",
-                    "format": "switch",
-                    "label": "إظهارها كنافذة منبثقة أيضاً",
-                    "icon": "sicon-toggle-off",
-                    "required": false,
-                    "description": "تظهر مرة واحدة لكل زيارة بعد عدد الثواني أدناه، ويستطيع الزائر إغلاقها. لا تظهر داخل محرر سلة.",
-                    "value": true,
-                    "selected": true
-                },
-                {
-                    "id": "delay",
-                    "type": "string",
-                    "format": "text",
-                    "label": "بعد كم ثانية تظهر النافذة",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": false,
-                    "required": false,
-                    "description": null,
-                    "minLength": 0,
-                    "maxLength": 180,
-                    "value": "8"
-                },
-                {
-                    "id": "bg_color",
-                    "type": "string",
-                    "format": "color",
-                    "inputType": "color",
-                    "label": "لون الخلفية",
-                    "icon": "sicon-format-fill",
-                    "required": false,
-                    "description": null,
-                    "value": ""
-                },
-                {
-                    "id": "color_scheme",
-                    "type": "items",
-                    "format": "dropdown-list",
-                    "source": "Manual",
-                    "label": "وضع الألوان",
-                    "icon": "sicon-list",
-                    "required": false,
-                    "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
-                    "options": [
-                        {
-                            "label": "حسب رأس الصفحة",
-                            "value": "auto",
-                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
-                        },
-                        {
-                            "label": "فاتح دائماً",
-                            "value": "light",
-                            "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
-                        },
-                        {
-                            "label": "داكن دائماً",
-                            "value": "dark",
-                            "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
-                        }
-                    ],
-                    "selected": [
-                        {
-                            "label": "حسب رأس الصفحة",
-                            "value": "auto",
-                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
-                        }
-                    ],
-                    "value": [
-                        {
-                            "label": "حسب رأس الصفحة",
-                            "value": "auto",
-                            "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
-                        }
-                    ]
-                }
-            ],
-            "key": "c179e4f5-3d4d-4f28-b35a-69fff429b873",
             "image": ""
         }
     ],
