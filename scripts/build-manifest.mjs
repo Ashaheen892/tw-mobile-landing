@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(18403793, 900),
@@ -10,23 +10,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس الشريط العائم",
-    icon: "sicon-store",
-    name: "dock-bar",
-    props: { "min-height": "100px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 136×104 بكسل. تظهر بحجم ٣٤×٢٦ بكسل.",
-      bars: [
-        ["شواحن وكيابل أصلية بضمان سنة", "Genuine chargers and cables with a 1-year warranty", "image", "", IMG.thumb, "right"],
-        ["استبدال مجاني خلال ١٤ يوماً", "Free exchange within 14 days", "icon", "sicon-refresh", "", "still"],
-        ["توصيل في نفس اليوم داخل المدن الكبرى", "Same-day delivery in major cities", "icon", "sicon-shipping-fast", "", "right"],
-      ],
-      brand: ["شحنة", "Shahna"], mark: ["إكسسوارات الجوال", "phone accessories"],
-      links: [[["المنافذ", "Ports"], "#ports"], [["الشحن", "Charging"], "#charge"], [["الكفرات", "Cases"], "#cases"], [["الطقم", "Kit"], "#kit"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط بديع للعناوين وكايرو بلاي للنص.",
-    }),
-  },
   {
     title: "واجهة الشحن",
     icon: "sicon-image",
@@ -260,30 +243,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["إشعار جديد · الآن", "New notification · now"], title: ["خصم على أول طلب", "Off your first order"], text: ["استخدم الكود عند الدفع، يعمل على كل الإكسسوارات.", "Use the code at checkout on any accessory."], percent: ["١٥٪", "15%"], code: "SHAHNA15", note: ["على الطلبات فوق ١٠٠ ر.س.", "On orders over SAR 100."], button: ["تسوّق الآن", "Shop now"], image: IMG.l }),
   },
-  {
-    title: "فوتر الودجات",
-    icon: "sicon-store",
-    name: "widget-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["توصيل في نفس اليوم — استبدال مجاني خلال ١٤ يوماً", "Same-day delivery — free exchange within 14 days"],
-      brand: ["شحنة", "Shahna"], mark: ["إكسسوارات أصلية", "GENUINE ACCESSORIES"],
-      about: ["متجر سعودي لإكسسوارات الجوال الأصلية بضمان وتوصيل سريع.", "A Saudi store for genuine phone accessories with warranty and fast delivery."],
-      payBg: "#ffffff", payInk: "#0d1020", payAccent: "#3d5afe",
-      col1Title: ["المتجر", "SHOP"],
-      col1: [[["الشواحن", "Chargers"], "#charge"], [["الكفرات", "Cases"], "#cases"], [["الطقم", "Kit"], "#kit"]],
-      col2: [[["التوافق", "Compatibility"], "#ports"], [["الأسئلة", "Questions"], "#faq"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ شحنة. جميع الحقوق محفوظة.", "© 2026 Shahna. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن منتج", "Hello, I have a question about a product"],
-      waBg: "#00c2a8", waInk: "#08121a", topBg: "#3d5afe", topInk: "#ffffff",
-    }),
-  },
 ];
 
-const tail = ["mobile-meters", "mobile-makers", "mobile-allies", "mobile-help", "mobile-offer", "widget-footer"];
+const tail = ["mobile-meters", "mobile-makers", "mobile-allies", "mobile-help", "mobile-offer"];
 const templates = [
-  { name: "shahna", is_default: true, primary_color: "#3d5afe", order: ["dock-bar", "charge-hero", "port-finder", "watt-calc", "case-swatch", "kit-stack", "spec-versus", "unbox-chat", "mobile-reels", "mobile-faq", ...tail] },
-  { name: "barq", is_default: false, primary_color: "#00a894", order: ["dock-bar", "charge-hero", "case-swatch", "kit-stack", "unbox-chat", "mobile-reels", "mobile-faq", ...tail] },
+  { name: "shahna", is_default: true, primary_color: "#3d5afe", order: ["charge-hero", "port-finder", "watt-calc", "case-swatch", "kit-stack", "spec-versus", "unbox-chat", "mobile-reels", "mobile-faq", ...tail] },
+  { name: "barq", is_default: false, primary_color: "#00a894", order: ["charge-hero", "case-swatch", "kit-stack", "unbox-chat", "mobile-reels", "mobile-faq", ...tail] },
 ];
 
 writeBundle({

@@ -84,9 +84,6 @@ export const baseCss = `
 html[data-lp-editing="0"] .mb-empty, html[data-lp-editing="0"] .mb-hint { display: none !important; }
 .mb-host { display: block; width: 100%; min-width: 0; container-type: inline-size; }
 body:has(.mb-host) { background: #f2f4f9; }
-html.mb-mode-light { ${LIGHT} }
-html.mb-mode-dark { ${DARK} }
-html.mb-mode-dark body:has(.mb-host) { background: #0b0e1a; }
 .component-card:has(> .mb-host:not(:empty)) { min-height: 0; }
 .mb-root {
   ${LIGHT}
@@ -95,13 +92,8 @@ html.mb-mode-dark body:has(.mb-host) { background: #0b0e1a; }
   display: block; box-sizing: border-box; color: var(--ink); background: var(--mb-section-bg, var(--page)); font-family: var(--font-main, inherit); line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-html.mb-kit-font .mb-root { --display:'Badeen Display', sans-serif; --sans:'Cairo Play', system-ui, sans-serif; font-family: var(--sans); }
 .mb-root.mb-light { ${LIGHT} }
-.mb-root.mb-dark, html.mb-mode-dark .mb-root.mb-auto { ${DARK} }
-@media (prefers-color-scheme: dark) {
-  html:not(.mb-mode-light) body:has(.mb-host) { background: #0b0e1a; }
-  html:not(.mb-mode-light) .mb-root.mb-auto { ${DARK} }
-}
+.mb-root.mb-dark { ${DARK} }
 .mb-root *, .mb-root *::before, .mb-root *::after { box-sizing: border-box; }
 .mb-root img { max-width: 100%; display: block; }
 .mb-root :where(a) { color: inherit; text-decoration: none; }
